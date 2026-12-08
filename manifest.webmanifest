@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Ուրա փողերս",
+  "short_name": "Ուրա փողերս",
+  "description": "Գրիր ծախսերդ ու եկամուտներդ ու միշտ իմացիր, թե որքան կարող ես ծախսել մինչև հաջորդ աշխատավարձը։",
+  "lang": "hy",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#f8ac45",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
